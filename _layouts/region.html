@@ -23,6 +23,8 @@ layout: default
   </h1>
   <p class="region-count">관광/문화시설 {{ page.at_count }}개</p>
 
+  {% include cat_links.html title="유형별·시군구별로 보기" %}
+
   {% include ad-slot.html slot="7080296704" label="상단 배너" %}
 
   {% if page.sigungu == "" or page.sigungu == nil %}
